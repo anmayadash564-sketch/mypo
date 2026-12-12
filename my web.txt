@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anmaya Dash — Graphic Designer</title>
+  </head>
+  <body>
+    <!-- Intro -->
+    <p>Hello, I'm</p>
+    <h1>ANMAYA DASH</h1>
+    <h2>Graphic Designer · Web Developer · Content Creator</h2>
+    <p>🎂 Age: 14</p>
+    <p>🏫 St. Mary School</p>
+    <!-- Skills strip -->
+    <p>Graphic Designing ✦ Web Development ✦ Content Creation</p>
+    <!-- About -->
+    <h3>About me</h3>
+    <h2>From a lazy kid to a skillful child.</h2>
+    <p>Before ↔ After</p>
+    <p>
+      I have changed a lot — from a lazy kid to a skillful child with a dream to
+      clear <strong>NEET</strong> and <strong>UPSC</strong> and also to think like
+      an entrepreneur.
+    </p>
+    <p><strong>Now I am not that person everybody knows.</strong></p>
+    <ul>
+      <li>🎯 NEET</li>
+      <li>🎯 UPSC</li>
+      <li>🎯 Entrepreneur Mindset</li>
+    </ul>
+    <!-- Skills -->
+    <h3>My skills</h3>
+    <h2>What I do</h2>
+    <ul>
+      <li><strong>🎨 Graphic Designing</strong> — Turning ideas into bold, eye-catching visuals.</li>
+      <li><strong>💻 Web Development</strong> — Building websites that look good and work well.</li>
+      <li><strong>🎬 Content Creation</strong> — Creating stories and content people enjoy.</li>
+    </ul>
+    <footer>© 2026 Anmaya Dash</footer>
+  </body>
+</html>
